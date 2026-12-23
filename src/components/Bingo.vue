@@ -28,6 +28,7 @@ import BingoElements2021 from '@/assets/archive/2021.json'
 import BingoElements2022 from '@/assets/archive/2022.json'
 import BingoElements2023 from '@/assets/archive/2023.json'
 import BingoElements2024 from '@/assets/archive/2024.json'
+import BingoElements2025 from '@/assets/archive/2025.json'
 import shuffle from 'lodash/shuffle'
 import { computed, onMounted, ref } from 'vue'
 import { useRoute } from 'vue-router'
@@ -70,6 +71,8 @@ function bingoEntries(year) {
     case 2024:
       return BingoElements2024.answers
     case 2025:
+      return BingoElements2025.answers
+    case 2026:
       return BingoElements.answers
     default:
       return []
